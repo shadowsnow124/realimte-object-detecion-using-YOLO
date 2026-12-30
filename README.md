@@ -14,16 +14,28 @@ It allows you to:
 - Webcam (480p)
 
 ## How to install
-Next create virtual environments using this command
+1. Create a virtual environment:
 ```bash
-python venv -m venv
+python -m venv venv
 ```
-Next you need to activate a virtual environments using this command
-Windows :
+2. Activate it.
+
+Windows:
 ```bash
-pip venv/activate
+venv\Scripts\activate
 ```
-Linux : 
+Linux:
 ```bash
 source venv/bin/activate
 ```
+3. Install the requirements:
+```bash
+pip install -r requirements.txt
+```
+
+## How to run
+```bash
+python main.py
+```
+Choose a model, confidence and resolution, or press Enter to use the defaults.
+Press `q` in the video window to quit.
