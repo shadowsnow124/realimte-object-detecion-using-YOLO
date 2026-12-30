@@ -1,0 +1,5 @@
+-r requirements.txt
+# Newer PyTorch versions can fail to export to NCNN
+torch==2.8.0
+torchvision==0.23.0
+ncnn==1.0.20261020
